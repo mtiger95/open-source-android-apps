@@ -27,7 +27,7 @@ A curated list of open-source tools for note-taking, file management, task track
 | [**MarkNote**](https://github.com/Shouheng88/MarkNote) | A Material Design Markdown note-taking application for Android. | `Java` | `AGPL-3.0` | 916 | — |
 | [**Memento**](https://github.com/yaa110/Memento) | A simple and elegant note-taking app. (Archived) | `Java` | Not specified | 258 | — |
 | [**Minimal-Todo**](https://github.com/avjinder/Minimal-Todo) | A fully Material Design To-Do app with just enough features to be useful. | `Java` | `MIT` | 2.2k | — |
-| [**Minitask**](https://github.com/luong-komorebi/Minitask) | A simple and lightweight to-do list and task management app. (Archived) | `Java` | `Apache-2.0` | 28 | — |
+| [**Minitask**](https://github.com/luong-komorebi/Minitask) | A simple and lightweight to-do list and task management app. (Archived) | `Java` | `Apache-2.0` | 27 | — |
 | [**My Brain**](https://github.com/mhss1/MyBrain) | An all-in-one app for managing tasks, notes, events, and more. | `Kotlin` | `GPL-3.0` | 2.2k | — |
 | [**neutriNote**](https://github.com/appml/neutrinote) | An ultra-compact, extensible rich markdown note app with math formula support. | `Java` | `GPL-3.0` | 475 | — |
 | [**Noice**](https://github.com/trynoice/android-app) | Helps you relax and boost productivity with minimal background noises. | `Kotlin` | `GPL-3.0` | 1.0k | [![Google Play](https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg)](https://play.google.com/store/apps/details?id=com.github.ashutoshgngwr.noice) |
