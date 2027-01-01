@@ -22,7 +22,7 @@ A curated list of open-source applications for maps, navigation, public transpor
 | [**TICE**](https://github.com/TICESoftware/tice-android) | A secure, real-time location sharing app for meeting up with friends and family. | `HTML` | `GPL-3.0` | 68 | — |
 | [**Tracker**](https://github.com/shivamsingh/Tracker) | A simple location tracker that updates a map and UI in a reactive way. (Archived) | `Java` | Not specified | 114 | — |
 | [**Transportr**](https://github.com/grote/Transportr) | A non-commercial app to make using public transport as easy as possible. | `Kotlin` | `GPL-3.0` | 1.2k | — |
-| [**Travel Mate**](https://github.com/project-travel-mate/Travel-Mate) | An app designed to be a complete travel guide for your trips. (Archived) | `Java` | `MIT` | 1.3k | — |
+| [**Travel Mate**](https://github.com/project-travel-mate/Travel-Mate) | An app designed to be a complete travel guide for your trips. (Archived) | `Java` | `MIT` | 1.4k | — |
 
 ---
 
